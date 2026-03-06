@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chandio Era</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0b0017;
+overflow:hidden;
+color:white;
+}
+
+/* PARTICLES BACKGROUND */
+body::before{
+content:"";
+position:absolute;
+width:200%;
+height:200%;
+background:radial-gradient(circle, purple 1px, transparent 1px);
+background-size:50px 50px;
+animation:moveParticles 40s linear infinite;
+opacity:0.2;
+}
+
+@keyframes moveParticles{
+from{transform:translate(0,0)}
+to{transform:translate(-200px,-200px)}
+}
+
+/* GLASS CARD */
+.card{
+position:relative;
+padding:50px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+border:2px solid rgba(180,0,255,0.6);
+box-shadow:0 0 40px rgba(180,0,255,0.5);
+text-align:center;
+width:90%;
+max-width:500px;
+animation:fadeUp 1.5s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px)
+}
+to{
+opacity:1;
+transform:translateY(0)
+}
+}
+
+/* TITLE */
+h1{
+font-size:38px;
+margin-bottom:20px;
+text-shadow:0 0 15px purple;
+}
+
+/* TYPING TEXT */
+.typing{
+font-size:18px;
+margin-bottom:30px;
+border-right:2px solid purple;
+white-space:nowrap;
+overflow:hidden;
+width:0;
+animation:typing 4s steps(40,end) forwards,
+blink .7s infinite;
+}
+
+@keyframes typing{
+to{width:100%}
+}
+
+@keyframes blink{
+50%{border-color:transparent}
+}
+
+/* BUTTON */
+.whatsapp{
+display:inline-block;
+padding:14px 30px;
+border-radius:40px;
+background:linear-gradient(45deg,purple,#a020f0);
+color:white;
+text-decoration:none;
+font-weight:bold;
+font-size:16px;
+transition:.3s;
+box-shadow:0 0 15px purple;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px violet;
+}
+
+/* FOOTER */
+footer{
+position:absolute;
+bottom:20px;
+font-size:13px;
+opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>Welcome to Chandio Era</h1>
+
+<div class="typing">
+For any kind of information contact us
+</div>
+
+<a class="whatsapp" href="https://wa.me/923125841877" target="_blank">
+📱 Contact on WhatsApp
+</a>
+</div>
+
+<footer>
+Chandio Era © 2026
+</footer>
+
+</body>
+</html>
